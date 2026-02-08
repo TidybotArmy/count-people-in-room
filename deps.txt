@@ -1,0 +1,2 @@
+# No external skill dependencies
+# Uses robot_sdk (base, yolo, sensors)
